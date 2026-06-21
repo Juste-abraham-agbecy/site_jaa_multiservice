@@ -1,0 +1,14 @@
+# Dossiers temporaires et de configuration
+.idea/
+.vscode/
+/node_modules/
+
+# Téléversements locaux (on ignore les images uploadées mais on garde le dossier)
+/uploads/*
+!/uploads/.gitkeep
+
+# Fichiers OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
